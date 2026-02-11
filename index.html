@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Portfolio Website with Login Form</h1>
+    <p>Welcome! Please log in to continue.</p>
+</header>
+
+<div class="container">
+    <div class="login-box">
+        <img src="zxc.png">
+
+        <h2>Login</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <div class="show-password">
+            <input type="checkbox" onclick="togglePassword()"> Show Password
+        </div>
+
+        <div class="buttons">
+            <button onclick="login()">Login</button>
+            <button class="reset-btn" onclick="resetForm()">Clear</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+</div>
+
+<footer>
+    <p>Student Name: MANZANO, JEAMMY F.</p>
+    <p>Course & Section: BSIT 2-Q</p>
+    <p>Subject Title: IT ELEC 1</p>
+    <p>Date: February 2026</p>
+    <p>Instructor Name: Samuel Mindaro</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
